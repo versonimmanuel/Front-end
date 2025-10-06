@@ -1,0 +1,86 @@
+*{
+  box-sizing:border-box;
+}
+body{
+  font-family:"Poppins",sans-serif;
+  background:#f7f8fc;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+.container{
+  background:#fff;
+  padding:25px;
+  width:350px;
+  border-radius:15px;
+  box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+h1,h2,h3,h4{
+  text-align:center;
+  color:#333;
+}
+.balance{
+  margin-bottom:20px;
+}
+.summary{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:20px;
+  background:#f1f1f1;
+  padding:10px;
+  border-radius:10px;
+}
+.money {
+  font-size:18px;
+  font-weight:bold;
+}
+.plus{
+  color:#2ecc71;
+}
+.minus{
+  color:#e74c3c;
+}
+.list{
+  list-style:none;
+  margin:0;
+  padding:0;
+  max-height:120px;
+  overflow-y:auto;
+}
+.list li{
+  background-color:#fff;
+  display:flex;
+  justify-content:space-between;
+  margin:10px 0;
+  padding:10px;
+  border-right:5px solid;
+  border-radius:8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+.list li.plus{
+  border-color:#2ecc71;
+}
+.list li.minus{
+  border-color:#e74c3c;
+}
+.delete-btn{
+  background:transparent;
+  border:none;
+  color:#e74c3c;
+  cursor:pointer;
+  font-weight:bold;
+}
+.btn{
+  width:100%;
+  padding:10px;
+  background:#3498db;
+  color:#fff;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:16px;
+}
+.btn:hover{
+  background:#2980b9;
+}
